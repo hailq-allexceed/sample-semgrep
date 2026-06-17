@@ -1,0 +1,15 @@
+{
+  "name": "sample-semgrep",
+  "version": "1.0.0",
+  "description": "Vulnerable JS sample app to validate Semgrep CE detection capabilities",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.0",
+    "mysql2": "^3.6.0",
+    "node-serialize": "^0.0.4"
+  }
+}
